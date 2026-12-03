@@ -1,0 +1,31 @@
+{
+  "detail": [
+    {
+      "type": "string_too_short",
+      "loc": [
+        "body",
+        "query"
+      ],
+      "msg": "String should have at least 1 character",
+      "input": " ",
+      "ctx": {
+        "min_length": 1
+      }
+    },
+    {
+      "type": "value_error",
+      "loc": [
+        "body",
+        "filters"
+      ],
+      "msg": "Value error, min_price must be less than or equal to max_price",
+      "input": {
+        "min_price": 15,
+        "max_price": 3
+      },
+      "ctx": {
+        "error": {}
+      }
+    }
+  ]
+}

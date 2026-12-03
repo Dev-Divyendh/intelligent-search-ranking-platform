@@ -1,0 +1,40 @@
+{
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "failed": 0
+  },
+  "indices": {
+    "retail-products-v1-564f88fbb02b4c82": {
+      "shards": {
+        "0": [
+          {
+            "routing": {
+              "state": "STARTED",
+              "primary": true,
+              "node": "CUX9x9G8RCWsJocownPgtQ"
+            },
+            "num_committed_segments": 1,
+            "num_search_segments": 1,
+            "segments": {
+              "_0": {
+                "generation": 0,
+                "num_docs": 504,
+                "deleted_docs": 0,
+                "size_in_bytes": 4858569,
+                "memory_in_bytes": 0,
+                "committed": true,
+                "search": true,
+                "version": "9.12.1",
+                "compound": true,
+                "attributes": {
+                  "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

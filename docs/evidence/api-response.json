@@ -1,0 +1,82 @@
+{
+  "backend": "opensearch",
+  "mode": "rerank",
+  "score_kind": "cross_encoder_logit",
+  "candidate_counts": {
+    "bm25": 15,
+    "dense": 15,
+    "fused": 15,
+    "reranked": 15
+  },
+  "hits": [
+    {
+      "rank": 1,
+      "product": {
+        "product_id": "AU-01-05",
+        "title": "Sonora Hush Over-Ear Headphones Active Noise Cancelling (Black)",
+        "brand": "Sonora",
+        "category": "headphones and audio",
+        "description": "Padded ear cups surround the ears for private listening on commutes. This version includes active noise cancelling.",
+        "attributes": {
+          "finish": "Black",
+          "feature": "Active Noise Cancelling",
+          "type": "Over-Ear Headphones",
+          "line": "Hush"
+        },
+        "price": 94.7,
+        "rating": 3.8,
+        "availability": true
+      },
+      "score": 6.228713035583496,
+      "bm25_rank": 5,
+      "dense_rank": 3,
+      "rrf_score": 0.03125763125763126
+    },
+    {
+      "rank": 2,
+      "product": {
+        "product_id": "AU-01-09",
+        "title": "Sonora Hush Over-Ear Headphones Adaptive Noise Cancelling (Black)",
+        "brand": "Sonora",
+        "category": "headphones and audio",
+        "description": "Padded ear cups surround the ears for private listening on commutes. This version includes adaptive noise cancelling.",
+        "attributes": {
+          "finish": "Black",
+          "feature": "Adaptive Noise Cancelling",
+          "type": "Over-Ear Headphones",
+          "line": "Hush"
+        },
+        "price": 119.66,
+        "rating": 3.3,
+        "availability": true
+      },
+      "score": 6.160943031311035,
+      "bm25_rank": 6,
+      "dense_rank": 2,
+      "rrf_score": 0.03128054740957967
+    },
+    {
+      "rank": 3,
+      "product": {
+        "product_id": "AU-01-01",
+        "title": "Sonora Hush Over-Ear Headphones Passive Isolation (Black)",
+        "brand": "Sonora",
+        "category": "headphones and audio",
+        "description": "Padded ear cups surround the ears for private listening on commutes. This version includes passive isolation.",
+        "attributes": {
+          "finish": "Black",
+          "feature": "Passive Isolation",
+          "type": "Over-Ear Headphones",
+          "line": "Hush"
+        },
+        "price": 73.84,
+        "rating": 3.7,
+        "availability": true
+      },
+      "score": 5.837345123291016,
+      "bm25_rank": 4,
+      "dense_rank": 1,
+      "rrf_score": 0.032018442622950824
+    }
+  ]
+}

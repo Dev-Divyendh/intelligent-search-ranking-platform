@@ -1,0 +1,4 @@
+Docker Compose version v2.39.4
+compose config exit=0
+unable to get image 'opensearchproject/opensearch:2.19.2': permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.51/images/opensearchproject/opensearch:2.19.2/json": dial unix /var/run/docker.sock: socket: operation not permitted
+compose up exit=1

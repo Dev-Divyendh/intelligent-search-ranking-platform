@@ -1,0 +1,44 @@
+{
+  "retail-products-v1-564f88fbb02b4c82": {
+    "settings": {
+      "index": {
+        "replication": {
+          "type": "DOCUMENT"
+        },
+        "knn.advanced": {
+          "approximate_threshold": "0"
+        },
+        "refresh_interval": "-1",
+        "number_of_shards": "1",
+        "provided_name": "retail-products-v1-564f88fbb02b4c82",
+        "knn": "true",
+        "creation_date": "1794973672976",
+        "analysis": {
+          "normalizer": {
+            "fold": {
+              "filter": [
+                "lowercase"
+              ],
+              "type": "custom"
+            }
+          },
+          "analyzer": {
+            "retail_text": {
+              "filter": [
+                "lowercase",
+                "asciifolding",
+                "stop"
+              ],
+              "tokenizer": "standard"
+            }
+          }
+        },
+        "number_of_replicas": "0",
+        "uuid": "PpuNyOLESzy38d5prgWJEA",
+        "version": {
+          "created": "136408027"
+        }
+      }
+    }
+  }
+}

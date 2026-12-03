@@ -1,0 +1,13 @@
+from collections.abc import Sequence
+
+class Encoding:
+    ids: list[int]
+    attention_mask: list[int]
+    type_ids: list[int]
+
+class Tokenizer:
+    @classmethod
+    def from_file(cls, path: str) -> Tokenizer: ...
+    def enable_truncation(self, *, max_length: int) -> None: ...
+    def enable_padding(self, *, pad_id: int, pad_token: str) -> None: ...
+    def encode_batch(self, input: Sequence[str | tuple[str, str]]) -> list[Encoding]: ...

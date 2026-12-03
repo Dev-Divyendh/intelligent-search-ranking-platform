@@ -1,0 +1,22 @@
+$ git diff --check
+exit=0
+$ git diff --check (temporary index including new files)
+exit=0
+$ git status --short --branch
+## No commits yet on master
+?? .gitattributes
+?? .github/
+?? .gitignore
+?? .python-version
+?? README.md
+?? compose.yaml
+?? config/
+?? data/
+?? docs/
+?? pyproject.toml
+?? scripts/
+?? src/
+?? tests/
+?? typings/
+?? uv.lock
+$ git diff --cached --name-only

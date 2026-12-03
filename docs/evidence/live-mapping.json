@@ -1,0 +1,99 @@
+{
+  "retail-products-v1-564f88fbb02b4c82": {
+    "mappings": {
+      "dynamic": "strict",
+      "_meta": {
+        "catalogue_sha256": "a86d2163aeb6409a9309c4532b545f7136073ad8a317418adae0190dba48f42f",
+        "vectors_sha256": "0c9d51b5f0377b38f9a41207bdfaf57dd6e27a75c572e8a20e02aece62f6141f"
+      },
+      "properties": {
+        "attribute_text": {
+          "type": "text",
+          "analyzer": "retail_text"
+        },
+        "attributes": {
+          "dynamic": "strict",
+          "properties": {
+            "feature": {
+              "type": "keyword",
+              "normalizer": "fold"
+            },
+            "finish": {
+              "type": "keyword",
+              "normalizer": "fold"
+            },
+            "line": {
+              "type": "keyword",
+              "normalizer": "fold"
+            },
+            "type": {
+              "type": "keyword",
+              "normalizer": "fold"
+            }
+          }
+        },
+        "availability": {
+          "type": "boolean"
+        },
+        "brand": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "normalizer": "fold"
+            }
+          },
+          "analyzer": "retail_text"
+        },
+        "category": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "normalizer": "fold"
+            }
+          },
+          "analyzer": "retail_text"
+        },
+        "description": {
+          "type": "text",
+          "analyzer": "retail_text"
+        },
+        "embedding": {
+          "type": "knn_vector",
+          "dimension": 384,
+          "method": {
+            "engine": "lucene",
+            "space_type": "cosinesimil",
+            "name": "hnsw",
+            "parameters": {
+              "ef_construction": 128,
+              "m": 16
+            }
+          }
+        },
+        "price": {
+          "type": "scaled_float",
+          "scaling_factor": 100.0
+        },
+        "product_id": {
+          "type": "keyword",
+          "normalizer": "fold"
+        },
+        "rating": {
+          "type": "float"
+        },
+        "title": {
+          "type": "text",
+          "fields": {
+            "keyword": {
+              "type": "keyword",
+              "normalizer": "fold"
+            }
+          },
+          "analyzer": "retail_text"
+        }
+      }
+    }
+  }
+}

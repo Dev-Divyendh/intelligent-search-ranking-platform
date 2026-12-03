@@ -1,0 +1,572 @@
+[
+  {
+    "code": "CP",
+    "category": "laptops and computer accessories",
+    "brands": [
+      "Novalith",
+      "CircuitRow",
+      "ByteHarbor",
+      "KiteWorks"
+    ],
+    "finishes": [
+      "Slate",
+      "Silver",
+      "Ink",
+      "Sand"
+    ],
+    "families": [
+      {
+        "line": "Aero",
+        "kind": "Ultrabook Laptop",
+        "base": 720,
+        "description": "Thin notebook with an efficient processor and a bright screen for travel and everyday computing.",
+        "features": [
+          "8 GB RAM",
+          "16 GB RAM",
+          "32 GB RAM"
+        ]
+      },
+      {
+        "line": "Forge",
+        "kind": "Workstation Laptop",
+        "base": 1120,
+        "description": "Mobile computer with discrete graphics for compiling large projects and rendering video.",
+        "features": [
+          "16 GB RAM",
+          "32 GB RAM",
+          "64 GB RAM"
+        ]
+      },
+      {
+        "line": "Span",
+        "kind": "USB-C Dock",
+        "base": 62,
+        "description": "Connect a notebook to external monitors, wired Ethernet and USB peripherals through one port.",
+        "features": [
+          "Single HDMI",
+          "Dual HDMI",
+          "Triple Display"
+        ]
+      },
+      {
+        "line": "Click",
+        "kind": "Wireless Mouse",
+        "base": 18,
+        "description": "Cordless pointing device with a USB receiver and an adjustable optical sensor.",
+        "features": [
+          "Compact",
+          "Silent Click",
+          "Vertical Grip"
+        ]
+      },
+      {
+        "line": "Chord",
+        "kind": "Mechanical Keyboard",
+        "base": 54,
+        "description": "Desktop typing board with replaceable switches and a detachable cable.",
+        "features": [
+          "Linear Switch",
+          "Tactile Switch",
+          "Low Profile"
+        ]
+      },
+      {
+        "line": "Vault",
+        "kind": "Portable SSD",
+        "base": 64,
+        "description": "Pocket solid state drive for fast file transfers and backups over USB-C.",
+        "features": [
+          "500 GB",
+          "1 TB",
+          "2 TB"
+        ]
+      },
+      {
+        "line": "Cradle",
+        "kind": "Laptop Stand",
+        "base": 24,
+        "description": "Raised platform tilts a computer screen toward eye level and clears desk space.",
+        "features": [
+          "Fixed Angle",
+          "Folding",
+          "Height Adjustable"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "AU",
+    "category": "headphones and audio",
+    "brands": [
+      "Sonora",
+      "EchoBay",
+      "LumaTone",
+      "Cadence"
+    ],
+    "finishes": [
+      "Black",
+      "Pearl",
+      "Navy",
+      "Moss"
+    ],
+    "families": [
+      {
+        "line": "Hush",
+        "kind": "Over-Ear Headphones",
+        "base": 74,
+        "description": "Padded ear cups surround the ears for private listening on commutes.",
+        "features": [
+          "Passive Isolation",
+          "Active Noise Cancelling",
+          "Adaptive Noise Cancelling"
+        ]
+      },
+      {
+        "line": "Dash",
+        "kind": "Sport Earbuds",
+        "base": 45,
+        "description": "Sweat resistant in-ear buds with stabilizing fins for a secure fit during running.",
+        "features": [
+          "IPX4",
+          "IPX5",
+          "IPX7"
+        ]
+      },
+      {
+        "line": "Pebble",
+        "kind": "Bluetooth Speaker",
+        "base": 35,
+        "description": "Battery powered wireless speaker projects sound for a small group.",
+        "features": [
+          "Indoor",
+          "Splash Resistant",
+          "Waterproof"
+        ]
+      },
+      {
+        "line": "Cast",
+        "kind": "USB Microphone",
+        "base": 42,
+        "description": "Desktop microphone captures spoken voice for calls, streaming and podcasts.",
+        "features": [
+          "Cardioid",
+          "Omnidirectional",
+          "Multi Pattern"
+        ]
+      },
+      {
+        "line": "Line",
+        "kind": "Studio Headphones",
+        "base": 63,
+        "description": "Wired monitor headphones reproduce recordings for editing and mixing at a desk.",
+        "features": [
+          "Closed Back",
+          "Open Back",
+          "Planar"
+        ]
+      },
+      {
+        "line": "Relay",
+        "kind": "Call Headset",
+        "base": 38,
+        "description": "Lightweight office headset has a boom microphone for two way conversation.",
+        "features": [
+          "Mono USB",
+          "Stereo USB",
+          "Wireless Boom"
+        ]
+      },
+      {
+        "line": "Deck",
+        "kind": "Record Player",
+        "base": 114,
+        "description": "Belt drive turntable plays vinyl records at two speeds.",
+        "features": [
+          "Manual",
+          "Auto Return",
+          "Built-in Preamp"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "AP",
+    "category": "shoes and apparel",
+    "brands": [
+      "StrideCo",
+      "NorthHem",
+      "FleetKind",
+      "WovenWay"
+    ],
+    "finishes": [
+      "Black",
+      "Blue",
+      "Clay",
+      "Olive"
+    ],
+    "families": [
+      {
+        "line": "Pace",
+        "kind": "Road Running Shoes",
+        "base": 68,
+        "description": "Cushioned trainers absorb repeated pavement impact during daily runs.",
+        "features": [
+          "Neutral",
+          "Stability",
+          "Wide Fit"
+        ]
+      },
+      {
+        "line": "Ridge",
+        "kind": "Trail Running Shoes",
+        "base": 81,
+        "description": "Lugged outsole grips loose dirt on uneven paths and protects the toes.",
+        "features": [
+          "Mesh Upper",
+          "Rock Plate",
+          "Waterproof"
+        ]
+      },
+      {
+        "line": "Harbor",
+        "kind": "Rain Jacket",
+        "base": 57,
+        "description": "Seam sealed outer shell sheds rain and packs into its own pocket.",
+        "features": [
+          "Light Shell",
+          "Pit Zips",
+          "Insulated"
+        ]
+      },
+      {
+        "line": "Weft",
+        "kind": "Merino Base Layer",
+        "base": 42,
+        "description": "Soft wool undershirt regulates warmth under outer clothing in cool weather.",
+        "features": [
+          "Lightweight",
+          "Midweight",
+          "Heavyweight"
+        ]
+      },
+      {
+        "line": "Loft",
+        "kind": "Fleece Pullover",
+        "base": 38,
+        "description": "Brushed fabric traps body heat during cool evenings.",
+        "features": [
+          "Quarter Zip",
+          "Half Zip",
+          "Full Zip"
+        ]
+      },
+      {
+        "line": "Drift",
+        "kind": "Walking Sandals",
+        "base": 31,
+        "description": "Open toe walking footwear has an adjustable strap and cushioned footbed.",
+        "features": [
+          "Classic",
+          "Arch Support",
+          "Wide Fit"
+        ]
+      },
+      {
+        "line": "Sprint",
+        "kind": "Training Shorts",
+        "base": 22,
+        "description": "Quick drying exercise shorts offer a free range of movement.",
+        "features": [
+          "5 Inch",
+          "7 Inch",
+          "Lined"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "HK",
+    "category": "home and kitchen",
+    "brands": [
+      "HearthLane",
+      "CopperFin",
+      "PantryFox",
+      "Morrow"
+    ],
+    "finishes": [
+      "Charcoal",
+      "Cream",
+      "Copper",
+      "Sage"
+    ],
+    "families": [
+      {
+        "line": "Spout",
+        "kind": "Electric Kettle",
+        "base": 37,
+        "description": "Heats water for tea, coffee and instant meals and shuts off automatically.",
+        "features": [
+          "1 Liter",
+          "1.5 Liter",
+          "Variable Temperature"
+        ]
+      },
+      {
+        "line": "Mill",
+        "kind": "Coffee Grinder",
+        "base": 33,
+        "description": "A burr mechanism crushes whole coffee beans just before brewing.",
+        "features": [
+          "Hand Crank",
+          "Electric Burr",
+          "Precision Dial"
+        ]
+      },
+      {
+        "line": "Sear",
+        "kind": "Cast Iron Skillet",
+        "base": 31,
+        "description": "Heavy frying pan retains heat for browning ingredients on a stovetop or over a fire.",
+        "features": [
+          "8 Inch",
+          "10 Inch",
+          "12 Inch"
+        ]
+      },
+      {
+        "line": "Seal",
+        "kind": "Food Storage Set",
+        "base": 20,
+        "description": "Stackable containers keep leftovers fresh with leak resistant lids.",
+        "features": [
+          "BPA Free Plastic",
+          "Borosilicate Glass",
+          "Freezer Glass"
+        ]
+      },
+      {
+        "line": "Blend",
+        "kind": "Countertop Blender",
+        "base": 52,
+        "description": "Spinning blades puree fruit and ice for smoothies or soups.",
+        "features": [
+          "500 Watt",
+          "800 Watt",
+          "1200 Watt"
+        ]
+      },
+      {
+        "line": "Mug",
+        "kind": "Insulated Travel Cup",
+        "base": 18,
+        "description": "Double wall drinking cup keeps coffee hot and fits a car cup holder.",
+        "features": [
+          "Flip Lid",
+          "Leakproof Lid",
+          "Handle"
+        ]
+      },
+      {
+        "line": "Fold",
+        "kind": "Dish Drying Rack",
+        "base": 24,
+        "description": "Countertop draining frame holds washed plates and cutlery next to a sink.",
+        "features": [
+          "Compact",
+          "Expandable",
+          "Two Tier"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "OD",
+    "category": "outdoors",
+    "brands": [
+      "TrailArc",
+      "SummitVale",
+      "FieldNest",
+      "TimberRay"
+    ],
+    "finishes": [
+      "Pine",
+      "Amber",
+      "Slate",
+      "Lake"
+    ],
+    "families": [
+      {
+        "line": "Roam",
+        "kind": "Daypack",
+        "base": 39,
+        "description": "Small hiking backpack carries a jacket, lunch and a hydration reservoir for day walks.",
+        "features": [
+          "18 Liter",
+          "24 Liter",
+          "32 Liter"
+        ]
+      },
+      {
+        "line": "Beacon",
+        "kind": "Headlamp",
+        "base": 21,
+        "description": "Wearable forehead light leaves both hands free for campsite chores in the dark.",
+        "features": [
+          "150 Lumen",
+          "300 Lumen",
+          "600 Lumen"
+        ]
+      },
+      {
+        "line": "Flask",
+        "kind": "Insulated Bottle",
+        "base": 26,
+        "description": "Vacuum sealed water vessel keeps drinks cold on a long hike.",
+        "features": [
+          "500 ml",
+          "750 ml",
+          "1 Liter"
+        ]
+      },
+      {
+        "line": "Grove",
+        "kind": "Backpacking Tent",
+        "base": 126,
+        "description": "Portable shelter has a rainfly, groundsheet and mesh vents for overnight trips.",
+        "features": [
+          "1 Person",
+          "2 Person",
+          "3 Person"
+        ]
+      },
+      {
+        "line": "Rest",
+        "kind": "Sleeping Pad",
+        "base": 41,
+        "description": "Ground mat cushions a sleeper and provides insulation on overnight camping trips.",
+        "features": [
+          "Foam",
+          "Inflatable",
+          "Insulated Air"
+        ]
+      },
+      {
+        "line": "Trek",
+        "kind": "Trekking Poles",
+        "base": 33,
+        "description": "A pair of adjustable walking sticks supports balance on steep descents.",
+        "features": [
+          "Aluminum",
+          "Folding Aluminum",
+          "Carbon Fiber"
+        ]
+      },
+      {
+        "line": "Glow",
+        "kind": "Camp Lantern",
+        "base": 25,
+        "description": "Area light illuminates a table or tent and hangs from a hook.",
+        "features": [
+          "Battery",
+          "Rechargeable",
+          "Solar"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "OF",
+    "category": "office supplies",
+    "brands": [
+      "PaperMint",
+      "DeskUnion",
+      "NoteField",
+      "ClerkWorks"
+    ],
+    "finishes": [
+      "Black",
+      "Blue",
+      "Burgundy",
+      "Forest"
+    ],
+    "families": [
+      {
+        "line": "Grid",
+        "kind": "Notebook",
+        "base": 7,
+        "description": "Bound paper pages for writing class notes, sketches and project plans.",
+        "features": [
+          "Ruled",
+          "Dot Grid",
+          "Graph"
+        ]
+      },
+      {
+        "line": "Flow",
+        "kind": "Gel Pens",
+        "base": 6,
+        "description": "Smooth ink writing instruments supplied as a multipack.",
+        "features": [
+          "Fine 0.5 mm",
+          "Medium 0.7 mm",
+          "Assorted Colors"
+        ]
+      },
+      {
+        "line": "File",
+        "kind": "Document Binder",
+        "base": 9,
+        "description": "Ring mechanism keeps hole punched paperwork together on a shelf.",
+        "features": [
+          "1 Inch",
+          "2 Inch",
+          "3 Inch"
+        ]
+      },
+      {
+        "line": "Raise",
+        "kind": "Monitor Riser",
+        "base": 27,
+        "description": "Elevated desktop shelf places an external display at a more comfortable viewing height.",
+        "features": [
+          "Fixed",
+          "Storage Drawer",
+          "Height Adjustable"
+        ]
+      },
+      {
+        "line": "Clip",
+        "kind": "Desk Lamp",
+        "base": 23,
+        "description": "Directional task light brightens a reading or writing surface.",
+        "features": [
+          "Warm LED",
+          "Dimmable",
+          "Clamp Mount"
+        ]
+      },
+      {
+        "line": "Time",
+        "kind": "Desk Planner",
+        "base": 12,
+        "description": "Paper organizer divides appointments and assignments into time blocks.",
+        "features": [
+          "Undated",
+          "Weekly",
+          "Daily"
+        ]
+      },
+      {
+        "line": "Sort",
+        "kind": "Desk Organizer",
+        "base": 16,
+        "description": "Desktop compartments collect loose pens, sticky notes and small stationery.",
+        "features": [
+          "Mesh",
+          "Bamboo",
+          "Modular"
+        ]
+      }
+    ]
+  }
+]

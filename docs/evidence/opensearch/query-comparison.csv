@@ -1,0 +1,41 @@
+qid,group,query,eligible,relevant,bm25_ndcg10,bm25_first_relevant,bm25_top1,dense_ndcg10,dense_first_relevant,dense_top1,rrf_ndcg10,rrf_first_relevant,rrf_top1,rerank_ndcg10,rerank_first_relevant,rerank_top1
+q01,identifier,CP-03-06,504,1,1.0,1,CP-03-06,0.33333333333333337,7,OF-06-03,1.0,1,CP-03-06,0.0,26,OF-06-02
+q02,identifier,au-04-01,504,1,1.0,1,AU-04-01,0.0,0,AU-02-03,0.6309297535714575,2,AU-02-03,0.0,27,AU-01-11
+q03,identifier,HK-06-07,504,1,1.0,1,HK-06-07,0.0,71,OF-01-02,1.0,1,HK-06-07,0.0,21,AP-04-06
+q04,identifier,OD-02-11,504,1,1.0,1,OD-02-11,0.0,87,OD-03-07,1.0,1,OD-02-11,0.0,21,CP-06-09
+q05,exact_title,NorthHem Harbor Rain Jacket Insulated (Blue),504,4,0.9432390091347096,1,AP-03-10,0.8549009111620124,1,AP-03-10,0.9432390091347096,1,AP-03-10,0.8525889978809906,1,AP-03-10
+q06,exact_title,PaperMint Grid Notebook Dot Grid (Black),504,4,1.0,1,OF-01-05,0.9000616718930067,1,OF-01-05,0.9578063895606481,1,OF-01-05,0.9000616718930067,1,OF-01-05
+q07,exact_title,TrailArc Roam Daypack 18 Liter (Pine),504,4,0.9432390091347096,1,OD-01-01,0.9327920754109958,1,OD-01-01,0.9432390091347096,1,OD-01-01,0.9432390091347096,1,OD-01-01
+q08,exact_title,EchoBay Hush Over-Ear Headphones Active Noise Cancelling (Pearl),504,8,1.0,1,AU-01-06,0.5709732774664331,1,AU-01-06,0.774959810107852,1,AU-01-06,0.9582380279827922,1,AU-01-06
+q09,lexical,cast iron skillet,504,12,1.0,1,HK-03-01,1.0,1,HK-03-07,1.0,1,HK-03-03,1.0,1,HK-03-09
+q10,lexical,mechanical keyboard tactile switch,504,4,1.0,1,CP-05-05,1.0,1,CP-05-05,1.0,1,CP-05-05,1.0,1,CP-05-06
+q11,lexical,Bluetooth speaker,504,12,1.0,1,AU-03-01,1.0,1,AU-03-04,1.0,1,AU-03-01,1.0,1,AU-03-03
+q12,lexical,USB-C portable SSD 2 TB,504,4,1.0,1,CP-06-09,0.9706697351338958,1,CP-06-11,1.0,1,CP-06-11,1.0,1,CP-06-10
+q13,paraphrase,something to stop the train noise while I listen to music,504,12,0.9398773184534308,1,AU-01-05,0.8221597614467125,1,AU-01-12,0.9705482036926623,1,AU-01-08,1.0,1,AU-01-08
+q14,paraphrase,keep my hands free while I see the path after sunset,504,12,0.43621154230977444,5,HK-04-01,0.5613123763384738,2,AP-01-06,1.0,1,OD-02-01,1.0,1,OD-02-05
+q15,paraphrase,make yesterday's dinner last in the fridge,504,12,0.0,0,,0.772837825180752,1,HK-04-11,0.772837825180752,1,HK-04-11,1.0,1,HK-04-11
+q16,paraphrase,get my screen up to eye level on my desk,504,24,0.0,37,OF-05-05,0.8232176424413181,1,OF-04-10,0.2006653270793007,5,OF-05-05,0.6312291724684248,1,CP-07-02
+q17,paraphrase,a place to sleep out of the rain on a camping trip,504,12,0.0,0,AP-03-09,1.0,1,OD-04-01,0.0,25,OD-05-05,0.0,13,OD-05-06
+q18,paraphrase,I want to grind whole beans before brewing my morning cup,504,12,0.0,13,HK-06-09,1.0,1,HK-02-07,0.7312625444731048,1,HK-02-03,1.0,1,HK-02-03
+q19,paraphrase,my feet slip on muddy forest paths when I go running,504,12,0.9066394294703547,1,AP-02-09,0.7568499429394473,1,AP-02-11,0.9690858440911655,1,AP-02-11,0.9281969734990326,1,AP-02-12
+q20,paraphrase,a way to plug two displays and wired internet into my notebook,504,8,0.0,33,HK-07-09,0.9817813983205824,1,CP-03-06,0.8592078342715351,1,CP-03-06,0.9330326188477231,1,CP-03-10
+q21,attribute,waterproof trail shoes,504,4,1.0,1,AP-02-09,0.9493174824541757,1,AP-02-09,0.969641755827033,1,AP-02-09,1.0,1,AP-02-11
+q22,attribute,borosilicate glass containers,504,8,1.0,1,HK-04-05,0.9872641350627119,1,HK-04-06,1.0,1,HK-04-06,1.0,1,HK-04-08
+q23,attribute,300 lumen headlamp,504,8,0.9293504486104711,1,OD-02-05,0.9484100410810223,1,OD-02-08,0.9306224172459786,1,OD-02-05,0.9987280313644925,1,OD-02-05
+q24,attribute,black fine 0.5 mm gel pens,504,4,1.0,1,OF-02-01,0.9725441290363183,1,OF-02-01,0.9935868175802309,1,OF-02-01,1.0,1,OF-02-01
+q25,attribute,laptop 32 GB RAM,504,12,0.9599182123022871,1,CP-01-09,0.8676920006017146,1,CP-01-11,0.9599182123022871,1,CP-01-11,0.9599182123022871,1,CP-01-11
+q26,category_brand,office supplies,504,84,1.0,1,OF-01-01,1.0,1,OF-07-08,1.0,1,OF-02-04,1.0,1,OF-07-06
+q27,category_brand,Sonora headphones,504,12,0.9077152076973255,1,AU-05-09,0.9838064321527923,1,AU-05-05,1.0,1,AU-05-05,0.9452200888099874,1,AU-05-09
+q28,category_brand,HearthLane kitchen,504,21,1.0,1,HK-01-01,1.0,1,HK-07-05,1.0,1,HK-01-01,1.0,1,HK-02-05
+q29,ambiguous,notebook,504,36,1.0,1,OF-01-01,1.0,1,OF-01-10,1.0,1,OF-01-02,1.0,1,OF-01-10
+q30,ambiguous,stand,504,24,1.0,1,CP-07-05,1.0,1,CP-07-01,1.0,1,CP-07-05,1.0,1,CP-07-06
+q31,ambiguous,light,504,36,0.43621154230977444,5,AP-03-01,1.0,1,OF-05-02,0.92663607790064,1,OD-07-04,1.0,1,OF-05-08
+q32,ambiguous,something for my morning coffee,504,36,1.0,1,HK-02-01,0.9636452638863133,1,HK-02-07,1.0,1,HK-02-03,1.0,1,HK-02-06
+q33,filter,headphones for a commute,15,4,0.6296645509121246,4,AU-05-09,0.8409245150412427,1,AU-01-01,0.7606042146206736,1,AU-01-01,1.0,1,AU-01-05
+q34,filter,a notebook for class,21,7,1.0,1,OF-01-01,1.0,1,OF-01-04,1.0,1,OF-01-02,1.0,1,OF-01-02
+q35,filter,something to carry water on a hike,40,8,0.9791222902201324,1,OD-03-01,0.533913172341234,3,OD-01-01,1.0,1,OD-03-01,0.5814844342749771,5,OD-01-04
+q36,filter,jacket for wet weather,10,3,1.0,1,AP-03-10,1.0,1,AP-03-10,1.0,1,AP-03-10,1.0,1,AP-03-10
+q37,filter,storage container,7,3,1.0,1,HK-04-06,1.0,1,HK-04-06,1.0,1,HK-04-06,1.0,1,HK-04-11
+q38,filter,laptop for video rendering,14,7,1.0,1,CP-02-01,0.954261064328125,1,CP-02-07,0.9907303971350372,1,CP-02-01,1.0,1,CP-02-07
+q39,filter,tent,0,0,0,0,,0,0,,0,0,,0,0,
+q40,lexical,graph paper notebook,504,8,0.9293504486104711,1,OF-01-09,0.95872301784697,1,OF-01-10,0.9306224172459786,1,OF-01-09,0.9646394487700007,1,OF-01-09

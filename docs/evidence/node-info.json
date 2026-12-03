@@ -1,0 +1,17 @@
+{
+  "name": "retail-1",
+  "cluster_name": "retail-search-lab",
+  "cluster_uuid": "cS9Az040R9iDptrkmW9Aag",
+  "version": {
+    "distribution": "opensearch",
+    "number": "2.19.2",
+    "build_type": "tar",
+    "build_hash": "e0ba5eebfa3f060fc76e4e2b5b61193a19470d4f",
+    "build_date": "2025-04-29T20:06:33.471315233Z",
+    "build_snapshot": false,
+    "lucene_version": "9.12.1",
+    "minimum_wire_compatibility_version": "7.10.0",
+    "minimum_index_compatibility_version": "7.0.0"
+  },
+  "tagline": "The OpenSearch Project: https://opensearch.org/"
+}

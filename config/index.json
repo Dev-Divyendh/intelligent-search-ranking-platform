@@ -1,0 +1,123 @@
+{
+  "settings": {
+    "index": {
+      "knn": true,
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "knn.advanced.approximate_threshold": 0,
+      "refresh_interval": "-1"
+    },
+    "analysis": {
+      "analyzer": {
+        "retail_text": {
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "asciifolding",
+            "stop"
+          ]
+        }
+      },
+      "normalizer": {
+        "fold": {
+          "type": "custom",
+          "filter": [
+            "lowercase"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "product_id": {
+        "type": "keyword",
+        "normalizer": "fold"
+      },
+      "title": {
+        "type": "text",
+        "analyzer": "retail_text",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "normalizer": "fold"
+          }
+        }
+      },
+      "brand": {
+        "type": "text",
+        "analyzer": "retail_text",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "normalizer": "fold"
+          }
+        }
+      },
+      "category": {
+        "type": "text",
+        "analyzer": "retail_text",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "normalizer": "fold"
+          }
+        }
+      },
+      "description": {
+        "type": "text",
+        "analyzer": "retail_text"
+      },
+      "attributes": {
+        "type": "object",
+        "dynamic": "strict",
+        "properties": {
+          "finish": {
+            "type": "keyword",
+            "normalizer": "fold"
+          },
+          "feature": {
+            "type": "keyword",
+            "normalizer": "fold"
+          },
+          "type": {
+            "type": "keyword",
+            "normalizer": "fold"
+          },
+          "line": {
+            "type": "keyword",
+            "normalizer": "fold"
+          }
+        }
+      },
+      "attribute_text": {
+        "type": "text",
+        "analyzer": "retail_text"
+      },
+      "price": {
+        "type": "scaled_float",
+        "scaling_factor": 100
+      },
+      "rating": {
+        "type": "float"
+      },
+      "availability": {
+        "type": "boolean"
+      },
+      "embedding": {
+        "type": "knn_vector",
+        "dimension": 384,
+        "method": {
+          "name": "hnsw",
+          "engine": "lucene",
+          "space_type": "cosinesimil",
+          "parameters": {
+            "ef_construction": 128,
+            "m": 16
+          }
+        }
+      }
+    }
+  }
+}

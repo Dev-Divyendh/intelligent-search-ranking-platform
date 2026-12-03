@@ -1,0 +1,2 @@
+POST /search HTTP 200
+POST invalid /search HTTP 422

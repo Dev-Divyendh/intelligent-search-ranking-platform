@@ -1,0 +1,6 @@
+import numpy as np
+import numpy.typing as npt
+
+class BM25Okapi:
+    def __init__(self, corpus: list[list[str]], k1: float = ..., b: float = ...) -> None: ...
+    def get_scores(self, query: list[str]) -> npt.NDArray[np.float64]: ...

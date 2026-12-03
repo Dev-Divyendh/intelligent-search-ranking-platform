@@ -1,0 +1,76 @@
+All checks passed!
+27 files already formatted
+0 errors, 0 warnings, 0 informations
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace/scratch/aa290823706f/project-work/intelligent-search-ranking-platform
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0, anyio-4.16.0
+collected 63 items
+
+tests/test_api.py ...............                                        [ 23%]
+tests/test_data.py .................                                     [ 50%]
+tests/test_evaluation.py ....                                            [ 57%]
+tests/test_live.py .........                                             [ 71%]
+tests/test_metrics.py .....                                              [ 79%]
+tests/test_offline.py ....                                               [ 85%]
+tests/test_search.py .........                                           [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.14-final-0 _______________
+
+Name                                      Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------------
+src/retail_search/__init__.py                 0      0      0      0   100%
+src/retail_search/api.py                     36      2      8      2    91%   39, 45
+src/retail_search/catalogue.py               46      0      8      0   100%
+src/retail_search/cli.py                     55      5     20      4    85%   40-41, 43, 56, 62
+src/retail_search/evaluate.py               110     20     26      3    82%   67, 88, 91, 209-234
+src/retail_search/judgments.py               52      0     20      0   100%
+src/retail_search/metrics.py                 41      0     12      0   100%
+src/retail_search/models.py                  93      4     22      4    93%   81, 108, 119, 134
+src/retail_search/offline.py                 45      0      6      0   100%
+src/retail_search/opensearch_backend.py      77      3     26      3    94%   59, 82, 124
+src/retail_search/pipeline.py                70      1     18      1    98%   106
+src/retail_search/retrieval.py               58      0     18      0   100%
+src/retail_search/schema.py                  65      0      2      0   100%
+-------------------------------------------------------------------------------------
+TOTAL                                       748     35    186     17    94%
+Coverage JSON written to file .artifacts/coverage.json
+============================== 63 passed in 6.70s ==============================
+opensearch warm-up: 160 searches
+opensearch measured pass 1: 160 searches
+opensearch measured pass 2: 160 searches
+opensearch measured pass 3: 160 searches
+mode,p5,p10,r5,r10,hit5,hit10,mrr,map,ndcg5,ndcg10,mrr100,map100,mean_ms,p50_ms,p95_ms,zero
+bm25,0.6512820512820513,0.523076923076923,0.5285917785917785,0.6897639397639398,0.8717948717948718,0.8717948717948718,0.8115384615384615,0.6422489033600145,0.802412229540182,0.818988179722194,0.8149808495962342,0.7823908116248106,4.563718199999999,4.186468,7.76983975,0.05
+dense,0.7076923076923077,0.6307692307692309,0.42368742368742374,0.6936813186813187,0.8974358974358975,0.9230769230769231,0.8711843711843711,0.6013712643176928,0.8014464682807286,0.8267023385871689,0.8718402368232382,0.779056012876007,16.957961633333333,16.5150205,21.4873333,0.025
+rrf,0.758974358974359,0.6128205128205128,0.56990231990232,0.7613451363451363,0.9743589743589743,0.9743589743589743,0.9410256410256411,0.7000419921054841,0.906072694926016,0.9029780476963014,0.9420512820512821,0.8715039680126191,22.299018158333336,21.2631685,31.617109550000002,0.025
+rerank,0.7641025641025642,0.6512820512820513,0.4758852258852259,0.6947496947496947,0.8717948717948718,0.8717948717948718,0.8512820512820514,0.6549386955636957,0.8149858072509409,0.8358096586468827,0.8576323012220448,0.8173328881313194,244.67189017500002,258.715443,349.31817229999996,0.025
+system,reference,metric,queries,mean_delta,wins,ties,losses,bootstrap_low,bootstrap_high
+rrf,bm25,ndcg10,39,0.08398986797410744,13,20,6,0.012479666191015254,0.16712360636554674
+rrf,bm25,mrr,39,0.12948717948717947,7,31,1,0.030769230769230767,0.241025641025641
+rrf,bm25,p10,39,0.08974358974358974,9,29,1,0.028205128205128202,0.16153846153846155
+rrf,dense,ndcg10,39,0.07627570910913264,20,11,8,-0.030158338415840584,0.18905841674583854
+rrf,dense,mrr,39,0.06984126984126984,6,31,2,-0.04188034188034188,0.18950549450549445
+rrf,dense,p10,39,-0.017948717948717944,8,24,7,-0.09743589743589744,0.04871794871794872
+rerank,rrf,ndcg10,39,-0.06716838904941877,13,17,9,-0.17635518029155547,0.022642391873378957
+rerank,rrf,mrr,39,-0.08974358974358974,1,33,5,-0.20256410256410254,0.007692307692307694
+rerank,rrf,p10,39,0.038461538461538464,8,26,5,-0.002564102564102568,0.08974358974358973
+top-100 neighbor overlap=0.995641 nonempty queries=39
+## No commits yet on master
+?? .github/
+?? .gitignore
+?? .python-version
+?? compose.yaml
+?? config/
+?? data/
+?? docs/
+?? pyproject.toml
+?? scripts/
+?? src/
+?? tests/
+?? typings/
+?? uv.lock
+verify_exit=0

@@ -1,0 +1,9 @@
+{
+  "catalogue_sha256": "a86d2163aeb6409a9309c4532b545f7136073ad8a317418adae0190dba48f42f",
+  "embeddings_sha256": "0c9d51b5f0377b38f9a41207bdfaf57dd6e27a75c572e8a20e02aece62f6141f",
+  "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "recipe": "bge-cls-unit-title-brand-category-description-id-attrs-v1",
+  "count": 504,
+  "dimension": 384,
+  "filename": "vectors-0c9d51b5f0377b38f9a41207bdfaf57dd6e27a75c572e8a20e02aece62f6141f.npy"
+}

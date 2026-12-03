@@ -1,0 +1,2 @@
+products=504 queries=40 pairs=20160 catalogue_sha256=a86d2163aeb6409a9309c4532b545f7136073ad8a317418adae0190dba48f42f
+grades {'0': 19491, '3': 402, '1': 184, '2': 83}

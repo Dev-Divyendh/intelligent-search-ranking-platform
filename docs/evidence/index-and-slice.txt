@@ -1,0 +1,3 @@
+retail-products-v1-564f88fbb02b4c82 {'count': 504, '_shards': {'total': 1, 'successful': 1, 'skipped': 0, 'failed': 0}}
+SKU [Scored(pid='CP-03-06', score=203.66826)]
+Self neighbor [Scored(pid='CP-01-01', score=1.0), Scored(pid='CP-01-09', score=0.993883), Scored(pid='CP-01-05', score=0.99385536)]
