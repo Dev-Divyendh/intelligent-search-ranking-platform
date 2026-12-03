@@ -11,7 +11,7 @@
 | Four primary experiments and exact reference experiments | Implemented and verified | [Benchmark](../benchmark.md), raw rankings, latency samples and query breakdowns |
 | Ruff, strict Pyright, pytest coverage and Git checks | Implemented and verified | [Final gate](../evidence/quality/full-gate.txt), [Git checks](../evidence/quality/git.txt) |
 | Docker Compose configuration | Implemented and verified | Standalone Compose v2.39.4 accepted the file, exit 0 |
-| Containerized launch | Deferred | [Compose startup attempt](../evidence/compose.txt) was blocked at the daemon socket. Native OpenSearch served the measured experiment. |
-| GitHub Actions workflow | Implemented but not verified | [Workflow](../../.github/workflows/quality.yml) prepared. No hosted run was launched. |
+| Containerized launch | Implemented and verified | [Hosted CI run](https://github.com/Dev-Divyendh/intelligent-search-ranking-platform/actions/runs/47026963726) successfully started OpenSearch with Docker Compose and indexed the catalogue. The original relevance benchmark used native OpenSearch. |
+| GitHub Actions workflow | Implemented and verified | [Hosted CI run](https://github.com/Dev-Divyendh/intelligent-search-ranking-platform/actions/runs/47026963726) passed lint, formatting, strict types, fixture regeneration, pinned model loading, indexing and all 63 tests. |
 | Independent assessors and production load trials | Planned | [Follow-up experiments](../interview.md) |
-| GitHub publication | Planned | User authorized publication to Dev-Divyendh/intelligent-search-ranking-platform. Historical Git logs in the evidence directory describe the original verification run. |
+| GitHub publication | Implemented and verified | All 92 original project files were published to Dev-Divyendh/intelligent-search-ranking-platform. Historical Git logs describe the original verification run. |

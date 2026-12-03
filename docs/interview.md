@@ -37,6 +37,6 @@
 
 ## Claim boundaries and production follow-up
 
-Use synthetic/offline qualifiers. Evidence supports a local native OpenSearch node, pinned model inference, a tested FastAPI service, the exact reference backend and the reported benchmark. Avoid claims of production volume, real customers, revenue, cloud deployment, successful Docker/GitHub Actions execution, independent manual annotation of 20,160 pairs, an LLM answer generator or general ranking superiority. The project did not fine-tune either model.
+Use synthetic/offline qualifiers. Evidence supports a local native OpenSearch node, pinned model inference, a tested FastAPI service, the exact reference backend and the reported benchmark. Avoid claims of production volume, real customers, revenue, cloud deployment, independent manual annotation of 20,160 pairs, an LLM answer generator or general ranking superiority. The project did not fine-tune either model.
 
 Before production, obtain real and separately held-out shopping intents, use multiple assessors, test SKU routing, brand/attribute extraction, variant diversity and selective reranking. Measure larger indexes, hard filter selectivity, concurrent HTTP load and cold starts. Add coordinated incremental inventory updates, replica/failover tests, authentication, monitoring and a controlled online experiment.

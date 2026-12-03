@@ -10,4 +10,6 @@
 | Validated an HTTP 200 for a filtered real reranked search and HTTP 422 for invalid input. | [HTTP smoke](../evidence/http-smoke.txt) · [Recorded response](../evidence/api-response.json) |
 | Passed 63 tests with 94% line-and-branch coverage. Hand-calculated metric tests, cutoff/dedup tests, actual model ordering, leakage checks and index recovery are included. | [Full terminal gate](../evidence/quality/full-gate.txt) |
 
-All metrics refer to this synthetic catalogue and fixed benchmark.
+Hosted GitHub Actions also passed the complete quality workflow, including Docker Compose startup, real model inference, OpenSearch indexing and all 63 tests. [View run](https://github.com/Dev-Divyendh/intelligent-search-ranking-platform/actions/runs/47026963726).
+
+All retrieval metrics refer to the original synthetic catalogue and fixed benchmark.

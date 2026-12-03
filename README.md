@@ -31,7 +31,7 @@ uv run --locked retail-search models
 uv run --locked retail-search embed
 ```
 
-**Start one OpenSearch node.** The verified route on Linux x86-64 is the official tar distribution. Open another terminal in the repository root and run `bash scripts/native-node.sh`. It downloads and checks the SHA-512 of OpenSearch 2.19.2 and starts a loopback node. Leave it running. Allow several GB for the archive and extracted runtime. With a functioning Docker daemon, the equivalent startup command is `docker compose up -d --wait`. The configuration passed Compose validation here. Container startup was blocked at the daemon socket.
+**Start one OpenSearch node.** The verified route on Linux x86-64 is the official tar distribution. Open another terminal in the repository root and run `bash scripts/native-node.sh`. It downloads and checks the SHA-512 of OpenSearch 2.19.2 and starts a loopback node. Leave it running. Allow several GB for the archive and extracted runtime. With a functioning Docker daemon, the equivalent startup command is `docker compose up -d --wait`. Docker Compose startup and indexing also passed in the [hosted CI run](https://github.com/Dev-Divyendh/intelligent-search-ranking-platform/actions/runs/47026963726). The published relevance and latency benchmark used the native Linux node.
 
 In the project terminal, wait for the node, index and run the quality gate:
 
@@ -66,6 +66,8 @@ curl -sS http://127.0.0.1:8000/search \
 The [recorded response](docs/evidence/api-response.json) includes scores, score type, branch ranks, candidate counts and product metadata. `GET /health` reports the initialized backend. `/docs` and `/openapi.json` expose the FastAPI contract. Invalid input yields HTTP 422. Incomplete upstream searches surface as 503.
 
 ## Evidence
+
+The [hosted quality workflow](https://github.com/Dev-Divyendh/intelligent-search-ranking-platform/actions/runs/47026963726) passed lint, formatting, strict type checks, fixture regeneration, model inference, container startup, indexing and all 63 tests.
 
 - [Primary metrics](docs/evidence/opensearch/summary.json), [per-query CSV](docs/evidence/opensearch/per-query.csv), [ranked hits](docs/evidence/opensearch/rankings.jsonl) and [raw latency samples](docs/evidence/opensearch/latency-samples.csv).
 - [Exact reference metrics](docs/evidence/local/summary.json) and [ANN agreement audit](docs/evidence/opensearch/ann-audit.csv).
